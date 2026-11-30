@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.com.tiourso.studio",
+      "sha256_cert_fingerprints": [
+        "8F:47:CC:02:20:36:3F:9C:B9:1E:42:5D:4A:A2:B0:B6:11:0E:4F:A2:8D:1A:57:D1:DD:97:A5:A8:81:F8:70:D4"
+      ]
+    }
+  }
+]
